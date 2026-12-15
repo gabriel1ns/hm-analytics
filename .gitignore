@@ -1,0 +1,20 @@
+# Datasets
+data/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Credentials
+.env
+kaggle.json
+
+# IDE
+.vscode/
+
+# Cache
+.cache/
