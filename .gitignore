@@ -1,6 +1,9 @@
 # Datasets
 data/
 
+# Apresentação local
+/apresentacao/
+
 # Python
 .venv/
 __pycache__/
